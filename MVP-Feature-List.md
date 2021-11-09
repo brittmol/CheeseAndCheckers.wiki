@@ -18,17 +18,18 @@ CheeseAndCheckers, a GoodReads clone, is a website for users to check out new bo
 * Logged in users can post a review of a boardgame
 
 ## 5. MyBoardGames
-* Logged in users can display games....
+* Logged in users can display all saved games
 
 ## 6. BoardGamesShelf
-* Logged in users can add games to these lists:
-  * Want to play
-  * Currently playing
-  * Played
+* Logged in users can add games to their saved lists
+* Logged in users can also add new lists
 
 ## 7. Played Status
 * Logged in users can change the status of their game
-  * Can be done on MyBoardGames or on the individual game
+  * Want to play
+  * Currently playing
+  * Played
+* Logged in users can change this by going to MyBoardGames or to the individual game
 
 ## 8. BONUS: Categories
 * Users can browse boardgames by category, name, etc
