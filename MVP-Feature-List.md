@@ -55,12 +55,12 @@ _user authentication_
 _need to be logged in_
 * GET `reviews/:review`
 * POST `reviews/:review`
-EDIT 
-* GET `reviews/:review/edit`
-* POST `reviews/:review/edit`
-DELETE 
-* GET `reviews/:review/delete`
-* POST `reviews/:review/delete`
+* EDIT
+  * GET `reviews/:review/edit`
+  * POST `reviews/:review/edit`
+* DELETE
+  * GET `reviews/:review/delete`
+  * POST `reviews/:review/delete`
 
 ### 5) MyBoardGames `/:user` 
 _need to be logged in_
