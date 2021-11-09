@@ -41,11 +41,31 @@ CheeseAndCheckers, a GoodReads clone, is a website for users to check out new bo
 -----------------------------------
 
 # Pages:
-### 1) Splash Page `/signup` & `/login`
-### 2) All BoardGames `/boardgames`
-### 3) BoardGame `/:boardgame`
-### 4) Post a Review `/:boardgame/reviews/:review` ?
-* need to be logged in
-### 5) MyBoardGames `/:user-boardgames` ?
-* need to be logged in
+### 0) Splash Page?
+### 1) Signup & Login Pages
+_user authentication_
+* GET `/signup` & `/login`
+* POST `/signup` & `/login`
+### 2) All BoardGames (Home Page)
+* GET `/boardgames`
+### 3) BoardGame 
+* GET `/boardgames/:boardgame`
+### 4) Post a Review 
+`/boardgames/:boardgame/reviews/:review`
+_need to be logged in_
+* GET `reviews/:review`
+* POST `reviews/:review`
+EDIT 
+* GET `reviews/:review/edit`
+* POST `reviews/:review/edit`
+DELETE 
+* GET `reviews/:review/delete`
+* POST `reviews/:review/delete`
+
+### 5) MyBoardGames `/:user` 
+_need to be logged in_
+* GET `/:user`
+* POST `/:user`
+* EDIT (AJAX)
+* DELETE (AJAX)
 
