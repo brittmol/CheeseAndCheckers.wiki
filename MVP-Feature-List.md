@@ -1,0 +1,50 @@
+# MVP Feature List
+CheeseAndCheckers, a GoodReads clone, is a website for users to check out new boardgames and review them.
+
+## 1. New account creation, login, logout
+* Users can signup, login, and logout
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in
+* Logged in users are re-directed back to last page they were on
+* Logged out users are re-directed to last page they were on or `/boardgames`
+
+## 2. Hosting on Heroku
+
+## 3. BoardGames
+* Users can browse games
+* Users can click on any game to see details of that game
+
+## 4. Reviews
+* Logged in users can post a review of a boardgame
+
+## 5. MyBoardGames
+* Logged in users can display games....
+
+## 6. BoardGamesShelf
+* Logged in users can add games to these lists:
+  * Want to play
+  * Currently playing
+  * Played
+
+## 7. Played Status
+* Logged in users can change the status of their game
+  * Can be done on MyBoardGames or on the individual game
+
+## 8. BONUS: Categories
+* Users can browse boardgames by category, name, etc
+
+## 9. BONUS: Search
+* Users can search boardgames by key terms
+
+
+-----------------------------------
+
+# Pages:
+### 1) Splash Page `/signup` & `/login`
+### 2) All BoardGames `/boardgames`
+### 3) BoardGame `/:boardgame`
+### 4) Post a Review `/:boardgame/reviews/:review` ?
+* need to be logged in
+### 5) MyBoardGames `/:user-boardgames` ?
+* need to be logged in
+
