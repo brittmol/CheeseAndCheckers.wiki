@@ -1,0 +1,55 @@
+# User Stories
+
+## View (GET) Boardgames
+### User Story
+* As a user, I want to be able to view a broad selection of boardgames
+### Acceptance Criteria
+* On `/boardgames` page:
+* On `/boardgames/:boardgame` page:
+* On `/board
+
+## Create (POST)
+### User Story
+### Acceptance Criteria
+
+## Update (PUT)
+## Delete (DELETE)
+
+-----------------------------------------------------------------
+
+## Sign Up 
+### User Story
+* As a User, I want to create an account so I can use the website.
+### Acceptance Criteria
+* Sign Up form can be accessed via `/signup`
+* User will need to fill out form fields: username, valid email, create new password, and confirm password
+* After filling out form and clicking a Submit button, User account is created
+* User is redirected to `/boardgames` (HOME) page
+* User's name is displayed at top of page to indicated User is logged in
+
+## Login 
+### User Story
+* As a User, I want to login to my account so I can use the website.
+### Acceptance Criteria
+* Login form included on `/user/login`
+* User will need to fill out form fields: valid email and password
+* After filling out form and clicking a Submit button, User account is logged into
+* User is redirected to `/boardgames` (HOME) page
+* User's name is displayed at top of page to indicated User is logged in
+
+## Logout
+### User Story
+* As a User, I want to log out of my account when I am done using the website.
+### Acceptance Criteria
+* A link/button on header can be clicked to Logout of User's account
+* User is redirected to home page `/boardgames` with option to log in at top of page
+
+## Demo User
+### User Story
+* As a User, I want to bypass the sign up process and be able to use the website's full functionality.
+### Acceptance Criteria
+* A link/button on header can be clicked to Login as a Demo User
+* User is redirected to `/boardgames` page
+* The name "Demo User" is displayed at top of page to indicated Demo User is logged in
+
+
