@@ -6,7 +6,8 @@
 ### Acceptance Criteria
 * On `/boardgames` page:
 * On `/boardgames/:boardgame` page:
-* On `/board
+* On `/shelf` page: (logged in users)
+
 
 ## Create (POST)
 ### User Story
