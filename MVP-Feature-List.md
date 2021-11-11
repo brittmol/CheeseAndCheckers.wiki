@@ -32,10 +32,10 @@ CheeseAndCheckers, a GoodReads clone, is a website for users to check out new bo
 * Logged in users can change this by going to MyBoardGames or to the individual game
 
 ## BONUS: Categories
-* Users can browse boardgames by category, name, etc (GET)
+* Users can browse boardgames by category, name, etc 
 
 ## BONUS: Search
-* Users can search boardgames by key terms (GET)
+* Users can search boardgames by key terms 
 
 
 -----------------------------------
