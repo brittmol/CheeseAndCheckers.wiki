@@ -21,7 +21,6 @@
 | categoryId | integer | not null, foreign key |
 
 * `categoryId` references the `Categories` table
-  * many boardGames to many categories
 
 ## Reviews Table
 
@@ -33,9 +32,7 @@
 | userId | integer | not null, foreign key|
 
 * `boardGameId` references the `BoardGames` Table
-  * many reviews to one boardGame
 * `userId` references the `Users` table
-  * many reviews to one userId
 
 ## GameShelfs Table
 
