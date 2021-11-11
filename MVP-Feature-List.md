@@ -11,31 +11,31 @@ CheeseAndCheckers, a GoodReads clone, is a website for users to check out new bo
 ## 2. Hosting on Heroku
 
 ## 3. BoardGames
-* Users can browse games
-* Users can click on any game to see details of that game
+* Users can view and browse games (GET)
 
-## 4. Reviews
-* Logged in users can post a review of a boardgame
+## 4. BoardGame Reviews
+* Users can view a specific board game and its reviews (GET)
+* Logged in users can post a review of a board game (POST)
+* Logged in users can edit and delete their own review (EDIT & DELETE)
 
-## 5. MyBoardGames
-* Logged in users can display all saved games
+## 5. GameShelf
+* Logged in users can view saved games in their game shelf lists (GET)
+* Logged in users can add new lists to their game shelf (POST)
+* Logged in users can add games to their saved lists (EDIT)
+* Logged in users can remove games from their saved lists (DELETE)
 
-## 6. BoardGamesShelf
-* Logged in users can add games to their saved lists
-* Logged in users can also add new lists
-
-## 7. Played Status
-* Logged in users can change the status of their game
+## 6. Played Status
+* Logged in users can change the status of their game (POST, EDIT, & DELETE) => (AJAX)
   * Want to play
   * Currently playing
   * Played
 * Logged in users can change this by going to MyBoardGames or to the individual game
 
-## 8. BONUS: Categories
-* Users can browse boardgames by category, name, etc
+## BONUS: Categories
+* Users can browse boardgames by category, name, etc (GET)
 
-## 9. BONUS: Search
-* Users can search boardgames by key terms
+## BONUS: Search
+* Users can search boardgames by key terms (GET)
 
 
 -----------------------------------
