@@ -4,7 +4,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| user_name | string | not null, unique |
+| username | string | not null, unique |
 | email | string | not null, unique |
 | hashedPassword | string | not null|
 
@@ -48,11 +48,23 @@
 | id | integer | not null, primary key |
 | category | string | not null |
 
-## JOIN Table
+## JOIN_Users_BoardGames Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | user_id | integer | not null |
 | boardGame_id | integer | not null |
-| gameShelf_id | integer | not null |
 
+## JOIN_GameShelf_BoardGames Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| game_shelf_id | integer | not null |
+| boardGame_id | integer | not null |
+
+## JOIN_Categories_BoardGames Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| category_id | integer | not null |
+| boardGame_id | integer | not null |
