@@ -48,4 +48,11 @@
 | id | integer | not null, primary key |
 | category | string | not null |
 
+## JOIN Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| user_id | integer | not null |
+| boardGame_id | integer | not null |
+| gameShelf_id | integer | not null |
 
