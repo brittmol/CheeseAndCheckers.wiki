@@ -14,7 +14,7 @@ CheeseAndCheckers, a GoodReads clone, is a website for users to check out new bo
 * Users can view and browse games (GET)
 
 ## 4. BoardGame Reviews
-* Users can view a specific board game and its reviews (GET)
+* All Users can view a specific board game and its reviews (GET)
 * Logged in users can post a review of a board game (POST)
 * Logged in users can edit and delete their own review (EDIT & DELETE)
 
