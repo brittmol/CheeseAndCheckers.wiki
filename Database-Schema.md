@@ -16,8 +16,8 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | title | string | not null |
-| summary| text| |
-| company| string| |
+| summary| text | not null |
+| company| string | not null |
 | category_id | integer | not null, foreign key |
 
 `user_id` references the `Users` table,
