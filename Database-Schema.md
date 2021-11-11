@@ -7,7 +7,8 @@
 | username | string | not null, unique |
 | email | string | not null, unique |
 | hashedPassword | string | not null|
-hashedPassword string.binary
+
+(hashedPassword string.binary)
 
 ## BoardGames Table
 
@@ -17,7 +18,6 @@ hashedPassword string.binary
 | title | string | not null |
 | summary| text| |
 | company| string| |
-| userId | integer | not null, foreign key |
 | categoryId | integer | not null, foreign key |
 
 `userId` references the `Users` table,
