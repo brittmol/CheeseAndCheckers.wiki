@@ -40,7 +40,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| listName| string| not null |
+| list_name| string| not null |
 
 ## Categories Table
 
