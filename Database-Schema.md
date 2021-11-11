@@ -20,7 +20,6 @@
 | company| string | not null |
 | category_id | integer | not null, foreign key |
 
-`user_id` references the `Users` table,
 `category_id` references the `Categories` table
 
 ## Reviews Table
