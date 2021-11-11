@@ -4,7 +4,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| username | string | not null, unique |
+| user_name | string | not null, unique |
 | email | string | not null, unique |
 | hashedPassword | string | not null|
 
@@ -18,10 +18,10 @@
 | title | string | not null |
 | summary| text| |
 | company| string| |
-| categoryId | integer | not null, foreign key |
+| category_id | integer | not null, foreign key |
 
-`userId` references the `Users` table,
-`categoryId` references the `Categories` table
+`user_id` references the `Users` table,
+`category_id` references the `Categories` table
 
 ## Reviews Table
 
@@ -29,11 +29,11 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | comment| text| not null |
-| boardGameId| integer | not null, foreign key|
-| userId | integer | not null, foreign key|
+| boardGame_id| integer | not null, foreign key|
+| user_id | integer | not null, foreign key|
 
-`boardGameId` references the `BoardGames` Table,
-`userId` references the `Users` table
+`boardGame_id` references the `BoardGames` Table,
+`user_id` references the `Users` table
 
 ## GameShelf Table
 
