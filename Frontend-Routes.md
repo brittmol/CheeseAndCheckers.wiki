@@ -1,41 +1,41 @@
 # `/login`
 ### Login Page
-This page displays a Login form
+This page displays a login form.
 * GET `/login`
 * POST `/login`
 
 # `/signup`
 ### Sign Up Page
-This page displays a Sign up form
+This page displays a sign-up form.
 * GET `/signup`
 * POST `/signup`
 
 # `/`
 ### Board Games Page (Home Page)
-this page is our landing page containing a selection of board games
+This is a landing page containing a selection of board games.
 * GET `/`
 * GET `/:boardgame`
-* POST/DELETE played status (api)
+* POST/DELETE played status (API)
 
 
 # `/:boardgame`
 ### Individual Board Game Page
-This page will show an individual board game and its reviews
+This page shows an individual board game and its reviews.
 * GET `/:boardgame`
 * GET `/reviews/new`
 * GET `/reviews/:id/edit`
-* POST/DELETE played status (api)
+* POST/DELETE played status (API)
 
 # `/reviews/new`
 ### New Review Form
-This page will show a form for making a new review to a certain board game
+This page displays a form for making a new review to a particular board game.
 * GET `/reviews/new`
 * POST `/reviews/new`
 
 
 # `/reviews/:id/edit`
 ### Review Page
-This page will allow us to edit the form for an existing review
+This page allows a user to view the form to edit or delete an existing review.
 * GET `/reviews/:id/edit`
 * POST `/reviews/:id/edit`
 * DELETE `/reviews/:id/edit`
@@ -43,7 +43,7 @@ This page will allow us to edit the form for an existing review
 
 # `/:username`
 ### My Games
-This page will show the users profile page with reviews and their saved board games
+This page displays the user's saved board games, game shelves, and reviews.
 * GET `/:username`
 * GET `/:boardgame`
 * GET `/:username/:gameshelf`
@@ -54,7 +54,7 @@ This page will show the users profile page with reviews and their saved board ga
 
 # `/:username/:gameshelf`
 ### Shelf Page
-This page will show individual game shelf and books included
+This page displays a particular game shelf and board games included.
 * GET `/username/:gameshelf`
 * POST `/api/:username/:gameshelf`(change played status)
 * DELETE `/api/:username/:gameshelf` (delete book off shelf)
