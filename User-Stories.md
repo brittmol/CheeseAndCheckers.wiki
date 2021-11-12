@@ -8,12 +8,13 @@
 * As a logged in user, I want to be able to add game shelves so I can organize the games I save. (POST, DELETE)
 
 ## Reviews
+### View Reviews
 * As a user, I want to be able to view all reviews for a game, so I can consider if it is a game worth playing. (GET)
 ### Acceptance Criteria
 * The page for a specific game, there is a community reviews section at the bottom
 * In the community reviews section, all of the reviews for a particular board game are displayed
 * Each review contains the username of the author and their comment
-
+### Create Reviews
 * As a logged in user, I want to write a review of a game, so I can share my experience with others. (POST)
 ### Acceptance Criteria
 On the page for a specific board game:
@@ -26,7 +27,7 @@ On the review form page:
 * There is a submit button which navigates back to the place where the review will live (the page for the specific board game)
 On the page for the user's saved games: 
 * There is a list of board games the user has reviewed, including the content of the reviews
-
+### Edit and Delete Reviews
 * As a logged in user, I want to be able to edit and delete any of my reviews should I change my mind or want to fix a typo. (EDIT, DELETE)
 ### Acceptance Criteria
 * A user can edit or delete any of their reviews from the saved games page
