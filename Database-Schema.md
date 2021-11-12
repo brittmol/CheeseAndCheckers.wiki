@@ -48,7 +48,7 @@
 | id | integer | not null, primary key |
 | category | string | not null |
 
-## shelvesToGames Table
+## ShelvesToGames Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -59,7 +59,7 @@
 * `boardGameId` references the `BoardGames` Table
 
 
-## categoriesToGames Table
+## CategoriesToGames Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
