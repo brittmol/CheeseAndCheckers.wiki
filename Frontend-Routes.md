@@ -12,13 +12,13 @@ This page displays a sign-up form.
 
 # `/`
 ### Splash Page
-This is a landing page containing a selection of board games.
+This is a page that displays the purpose of the website.
 * GET `/`
 * GET `/boardgames`
 
 # `/boardgames`
 ### Board Games Page (Home Page)
-This is ????
+This is a landing page containing a selection of board games.
 * GET `/boardgames`
 * GET `/boardgames/:boardgameid`
 
@@ -66,4 +66,3 @@ other things we can click on this page
 ### Shelf Page
 This page displays a particular game shelf and board games included.
 * GET `/gameshelves/:gameshelfId`
-* DELETE `/gameshelves/:gameshelfId` (delete shelf)
