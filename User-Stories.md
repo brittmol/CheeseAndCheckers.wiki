@@ -6,6 +6,7 @@
 * As a logged in user, I want to be able to save/add/remove games to and from  my game shelf, So I can see the games that I'm interested in. (POST, EDIT, DELETE)
 * As a logged in user, I want to be able to add game shelves so I can organize the games I save. (POST, DELETE)
 ## Reviews
+* As a user, I want to be able to view all reviews for a game, so I can consider if it is a game worth playing. (GET)
 * As a logged in user, I want to write a review of a game, so I can share my experience with others. (POST)
 * As a logged in user, I want to be able to edit and delete any of my reviews, so I don’t embarrass myself. (EDIT, DELETE)
 ## Played status
