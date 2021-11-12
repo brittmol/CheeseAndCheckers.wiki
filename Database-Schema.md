@@ -69,3 +69,4 @@
 * `categoryId` references the `Categories` Table
 * `boardGameId` references the `BoardGames` Table
 
+
