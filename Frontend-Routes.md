@@ -11,15 +11,15 @@ This page displays a sign-up form.
 * POST `/signup`
 
 # `/`
-### Home Page
+### Splash Page
 This is a landing page containing a selection of board games.
 * GET `/`
-* GET `/:boardgame`
+* GET `/boardgames`
 
 # `/boardgames`
 ### Board Games Page (Home Page)
 This is ????
-* GET `/`
+* GET `/boardgames`
 * GET `/boardgames/:boardgameid`
 
 # `boardgames/:boardgame`
@@ -38,23 +38,32 @@ This page displays a form for making a new review to a particular board game.
 
 # `/reviews/:id/edit`
 ### Review Page
-This page allows a user to view the form to edit or delete an existing review.
+This page allows a user to view the form to edit an existing review.
 * GET `/reviews/:id/edit`
 * POST `/reviews/:id/edit`
-* DELETE `/reviews/:id/edit`
+* GET `/reviews/:id/delete`
 
 
-# `/:username`
+# `/reviews/:id/delete`
+### Review Page
+This page allows a user to delete an existing review.
+* GET `/reviews/:id/delete`
+* POST `/reviews/:id/delete`
+
+
+# `/gameshelves`
 ### My Games
 This page displays the user's saved board games, game shelves, and reviews.
-* GET `/:username`
-* GET `/:boardgame`
-* GET `/:username/:gameshelf`
+* GET `/gameshelves`
+* GET `/gameshelves/:gameshelfId`
+-------------------------
+other things we can click on this page
+* GET `/boardgames/:boardgameId`
 * GET `/reviews/new`
 * GET `/reviews/:id/edit`
 
-# `/:username/:gameshelf`
+# `/gameshelves/:gameshelfId`
 ### Shelf Page
 This page displays a particular game shelf and board games included.
-* GET `/username/:gameshelf`
-* DELETE `/:username/:gameshelf` (delete shelf)
+* GET `/gameshelves/:gameshelfId`
+* DELETE `/gameshelves/:gameshelfId` (delete shelf)
