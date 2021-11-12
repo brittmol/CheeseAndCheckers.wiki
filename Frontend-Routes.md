@@ -56,5 +56,4 @@ This page displays the user's saved board games, game shelves, and reviews.
 ### Shelf Page
 This page displays a particular game shelf and board games included.
 * GET `/username/:gameshelf`
-* POST `/api/:username/:gameshelf`(change played status)
-* DELETE `/api/:username/:gameshelf` (delete book off shelf)
+* DELETE `/:username/:gameshelf` (delete shelf)
