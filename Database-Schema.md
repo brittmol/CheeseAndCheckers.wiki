@@ -15,7 +15,7 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
-| title | string | not null |
+| title | string | not null, unique |
 | summary| text | not null |
 | company| string | not null |
 | categoryId | integer | not null, foreign key |
