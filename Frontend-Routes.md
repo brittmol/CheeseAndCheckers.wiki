@@ -11,15 +11,21 @@ This page displays a sign-up form.
 * POST `/signup`
 
 # `/`
-### Board Games Page (Home Page)
+### Home Page
 This is a landing page containing a selection of board games.
 * GET `/`
 * GET `/:boardgame`
 
-# `/:boardgame`
+# `/boardgames`
+### Board Games Page (Home Page)
+This is ????
+* GET `/`
+* GET `/boardgames/:boardgameid`
+
+# `boardgames/:boardgame`
 ### Individual Board Game Page
 This page shows an individual board game and its reviews.
-* GET `/:boardgame`
+* GET `boardgames/:boardgame`
 * GET `/reviews/new`
 * GET `/reviews/:id/edit`
 
