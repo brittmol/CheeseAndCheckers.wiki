@@ -34,7 +34,7 @@
 * `boardGameId` references the `BoardGames` Table
 * `userId` references the `Users` table
 
-## GameShelfs Table
+## GameShelves Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
@@ -48,16 +48,24 @@
 | id | integer | not null, primary key |
 | category | string | not null |
 
-## JOIN_GameShelf_BoardGames Table
+## JOIN_GameShelves_BoardGames Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
-| gameShelfId | integer | not null |
-| boardGameId | integer | not null |
+| gameShelfId | integer | not null, foreign key |
+| boardGameId | integer | not null, foreign key |
+
+* `gameShelfId` references the `GameShelves` Table
+* `boardGameId` references the `BoardGames` Table
+
 
 ## JOIN_Categories_BoardGames Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
-| categoryId | integer | not null |
-| boardGameId | integer | not null |
+| categoryId | integer | not null, foreign key |
+| boardGameId | integer | not null, foreign key |
+
+* `categoryId` references the `Categories` Table
+* `boardGameId` references the `BoardGames` Table
+
