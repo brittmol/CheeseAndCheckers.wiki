@@ -15,8 +15,6 @@ This page displays a sign-up form.
 This is a landing page containing a selection of board games.
 * GET `/`
 * GET `/:boardgame`
-* POST/DELETE played status (API)
-
 
 # `/:boardgame`
 ### Individual Board Game Page
@@ -24,7 +22,6 @@ This page shows an individual board game and its reviews.
 * GET `/:boardgame`
 * GET `/reviews/new`
 * GET `/reviews/:id/edit`
-* POST/DELETE played status (API)
 
 # `/reviews/new`
 ### New Review Form
@@ -49,8 +46,6 @@ This page displays the user's saved board games, game shelves, and reviews.
 * GET `/:username/:gameshelf`
 * GET `/reviews/new`
 * GET `/reviews/:id/edit`
-* POST `/api/:username` (change played status)
-* DELETE `/api/:username/:gameshelf` (delete book off shelf)
 
 # `/:username/:gameshelf`
 ### Shelf Page
