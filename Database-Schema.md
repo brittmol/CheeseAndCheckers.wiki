@@ -18,9 +18,6 @@
 | title | string | not null, unique |
 | summary| text | not null |
 | company| string | not null |
-| categoryId | integer | not null, foreign key |
-
-* `categoryId` references the `Categories` table
 
 ## Reviews Table
 
@@ -40,6 +37,9 @@
 | ----------- | --------- | ------- |
 | id | integer | not null, primary key |
 | shelfName | string| not null |
+| userId | integer | not null, foreign key |
+
+* `userId` references the `Users` table
 
 ## Categories Table
 
