@@ -22,10 +22,10 @@ This is a landing page containing a selection of board games.
 * GET `/boardgames`
 * GET `/boardgames/:boardgameid`
 
-# `boardgames/:boardgame`
+# `/boardgames/:boardgameId`
 ### Individual Board Game Page
 This page shows an individual board game and its reviews.
-* GET `boardgames/:boardgame`
+* GET `/boardgames/:boardgameId`
 * GET `/reviews/new`
 * GET `/reviews/:id/edit`
 
