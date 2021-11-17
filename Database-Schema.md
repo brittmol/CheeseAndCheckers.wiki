@@ -18,6 +18,7 @@
 | title | string | not null, unique |
 | summary| text | not null |
 | company| string | not null |
+| image | text | not null |
 
 ## Reviews Table
 
