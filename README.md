@@ -27,44 +27,37 @@ The app used Pug to design front-end.
 
 ## CheeseAndCheckers Pages
 ### Splash Page
+When the user goes to the website, they will see option to sign up, log in, or be re-directed for the boardgames page. 
 
 ### User Authentication
-When the user signs up to the website, their confirmed password is translated into a hashed string using bcrypt and stored in the database. When the user logs in, their password is rehashed and compared to the same stored value in the database to verify credentials. Authorization restrictions are applied to all paths to limit visibility of pages to logged-in users only.
-
+When the user signs up to the website, their confirmed password is translated into a hashed string using bcrypt and stored in the database. When the user logs in, their password is rehashed and compared to the same stored value in the database to verify credentials. Authorization restrictions are applied to adding/editing/deleting reviews and anything dealing with Game Shelves to limit visibility of those features to logged-in users only.
 
 ![GitHub Logo](link to image)
 
-
 ### Board Games Page
-When the user clicks on the "Board Games" button on the nav bar, they are directed to this page which displays a list of board games and their details. The user is able to click on a game and get redirected to a page that has more information on that individual board game. The User is also able to use the search functionality in the navigation bar and filter the board games to show only those that include the letters/words being searched.
+When the user clicks on the logo or the "Board Games" button on the navigation bar, they are directed to this page which displays a list of board games and their details. The user is able to click on a game and get redirected to a page that has more information on that individual board game. The User is also able to use the search functionality in the navigation bar and filter the board games to show only those that include the letters/words being searched.
 
 ![alt](link to image)
 
 ### Individual Board Game Page
+When the user clicks on a specific board game in the Board Games page, they are redirected to this page which displays the board game, details of that board games, and a list of reviews on that board game. If the user is logged-in, the user can change their played status and add the board game to a number of shelves. The logged-in user can also write a review, as well as edit and delete any review they wrote on that page.
+
+![alt](link to image)
+
 ### Add and Edit a Review Pages
+When a logged-in user clicks on the "Write a Review" button on the Individual Board Game page, they are redirected to the Add a Review page, which is similar to the Individual Board Game Page, with the added functionality of being able to add a review. 
+When a logged-in user clicks on the "edit" button on their own review, they are redirected to the Edit a Review page, which is similar to the Individual Board Game Page, with the added functionality of being able to edit a review. 
+When a logged-in user clicks on the "delete" button on their own review, their review is deleted from the page.
+
+![alt](link to image)
+
 ### My Board Games Page
+When a logged-in user clicks on the "My Board Games" button on the navigation bar, they are redirected to this page which displays a list of board games that have been saved to the user's Game Shelves. The user is able to click on a Game Shelf and display only the board games saved to that particular shelf. The user can also add a Game Shelf, edit the name, and delete the shelf entirely. The user is also able to click on a game and get redirected to a page that has more information on that individual board game. 
+
+![alt](link to image)
+
 ### About Us Page
-
-
-
-When the user clicks on a question in their question feed page, they are re-directed to a Question page with that specific question and all answers relating to that question. Clicking the "Answer" button allows the user to add a new answer to that question.
-
-![alt](link to image)
-
-When the user clicks on the comments icon in an answer post on the Question page, they are re-directed to an Answer page with that specific answer and all comments relating to that question. Clicking the "Comment" button allows the user to add a new comment to that answer.
-
-### New Question
-When the user clicks on the navigation bar "Add Question", they are re-directed to a form page that allows the user to ask a question, include content for that question, and choose a category for that question. 
-
-![alt](link to image)
-
-### Edit Question/Answer/Comment
-The user will only be able to edit their own posts. When the user clicks on the "edit" button for any of their posts, they are re-directed to a form page that allows the user edit any of their content for their post.
-
-![alt](link to image)
-
-### Delete Question/Answer/Comment
-The user will only be able to delete their own posts.  When a user clicks "delete" the question, answer, or comment will be removed from the stream of posts.
+When a user clicks on the "About Us" button on the navigation bar, they are redirected to this page which displays all the developers that worked on this website and some information about each of them.
 
 ![alt](link to image)
 
